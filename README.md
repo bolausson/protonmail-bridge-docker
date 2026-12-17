@@ -1,7 +1,6 @@
 > **Moved:** this image now lives in
 > [bolausson/protonmail-bridge-x-gm-labels](https://github.com/bolausson/protonmail-bridge-x-gm-labels).
-> This fork is no longer updated; it stays only for
-> [shenxn/protonmail-bridge-docker#138](https://github.com/shenxn/protonmail-bridge-docker/pull/138).
+> This fork is no longer updated.
 
 # ProtonMail IMAP/SMTP Bridge Docker Container
 
